@@ -1,4 +1,8 @@
-## Hi there 👋
+## hi fellow nomads !
+
+i dabble in the dark arts of binary obfuscation and concurrent fault tolerant systems.
+reach out to me at bsky.
+
 
 <!--
 **awokensavant/awokensavant** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
